@@ -16,6 +16,8 @@ Bot:  📹 (1080x1920 seslendirmeli video)
       [⬆️ YouTube'a yükle]
 ```
 
+**Adım adım kurulum videosu:** [youtu.be/c1R5docL6u0](https://youtu.be/c1R5docL6u0) (3 dk, Türkçe)
+
 **En kolay yol:** [TALIMAT.md](TALIMAT.md) dosyasındaki metni kopyala, terminalde Claude Code'a yapıştır; kurulumu seninle birlikte adım adım yapar.
 
 ## Gerekenler
