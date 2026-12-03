@@ -1,0 +1,14 @@
+{
+  "name": "telegram-senaryo-botu",
+  "version": "1.0.0",
+  "description": "Telegram'dan konu yaz: yapay zekâ YouTube Shorts senaryosu yazsın, seslendirmeli dikey videoyu hazırlasın, istersen YouTube'a yüklesin",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=18.17" },
+  "scripts": {
+    "test": "node --test",
+    "start": "node bin/calistir.mjs",
+    "deneme": "node bin/deneme.mjs",
+    "youtube-giris": "node bin/youtube-giris.mjs"
+  }
+}

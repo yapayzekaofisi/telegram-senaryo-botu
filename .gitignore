@@ -1,0 +1,4 @@
+.env
+veri/
+node_modules/
+*.log
